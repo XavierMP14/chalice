@@ -8,7 +8,7 @@ alabaster==1.0.0
     # via sphinx
 ast-serialize==0.3.0
     # via mypy
-astroid==3.3.11
+astroid==4.0.4
     # via pylint
 babel==2.18.0
     # via sphinx
@@ -18,7 +18,7 @@ botocore==1.43.5
     # via
     #   boto3
     #   s3transfer
-certifi==2026.4.22
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.4.7
     # via requests
@@ -44,7 +44,7 @@ flake8==7.3.0
     # via -r requirements-dev.in
 hypothesis==6.152.4
     # via -r requirements-test.in
-idna==3.13
+idna==3.15
     # via requests
 imagesize==2.0.0
     # via sphinx
@@ -95,9 +95,9 @@ pygments==2.20.0
     #   doc8
     #   pytest
     #   sphinx
-pylint==3.3.9
+pylint==4.0.9
     # via -r requirements-dev.in
-pytest==9.0.3
+pytest==9.2.0
     # via
     #   -r requirements-test.in
     #   pytest-cov
@@ -160,7 +160,7 @@ typing-extensions==4.15.0
     #   astroid
     #   exceptiongroup
     #   mypy
-urllib3==2.6.3
+urllib3==2.8.0
     # via
     #   botocore
     #   requests
